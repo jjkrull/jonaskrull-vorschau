@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CMS-Prototyp · jonaskrull.co</title>
+  <!-- Wegwerf-Prototyp: Sveltia CMS mit test-repo-Backend. Daten bleiben im Browser (OPFS), kein Git, kein Login. -->
+  <link rel="cms-seed-url" href="seed/manifest.json">
+  <script>
+    // Oberfläche auf Deutsch, solange der Besucher in den Einstellungen nichts anderes gewählt hat.
+    try {
+      const k = 'sveltia-cms.prefs', p = JSON.parse(localStorage.getItem(k) || '{}') || {};
+      if (!p.locale || p.locale === 'auto') { p.locale = 'de'; localStorage.setItem(k, JSON.stringify(p)); }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <script src="https://unpkg.com/@sveltia/cms@0.271.3/dist/sveltia-cms.js"></script>
+</body>
+</html>

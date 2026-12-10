@@ -1,4 +1,4 @@
-import{B as e,E as t,F as n,G as r,J as i,K as a,P as o,S as s,W as c,l,p as u,q as d,y as f}from"./three.module.Cvl3rfFt.js";import{effScroll as p,tune as m}from"./tune.CjQegBcz.js";import{a as h,i as g,n as _,o as v,s as y}from"./handoff.Cf8LS3uJ.js";var b=-.9,x=1.9,S=`
+import{B as e,E as t,F as n,G as r,J as i,K as a,P as o,S as s,W as c,l,p as u,q as d,y as f}from"./three.module.Cvl3rfFt.js";import{effScroll as p,tune as m}from"./tune.ByhY4CNY.js";import{a as h,i as g,n as _,o as v,s as y}from"./handoff.Cf8LS3uJ.js";var b=-.9,x=1.9,S=`
 float softbox(vec3 r, vec3 dir, vec2 size, float edge) {
   vec3 up = abs(dir.y) > 0.9 ? vec3(1.0, 0.0, 0.0) : vec3(0.0, 1.0, 0.0);
   vec3 tx = normalize(cross(up, dir));

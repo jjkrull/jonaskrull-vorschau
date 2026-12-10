@@ -1,0 +1,41 @@
+# Jonas Krull
+
+> Jonas Krull: lighting designer, technical production manager and network engineer for trade fairs, events and shows. Based in Frankfurt am Main.
+
+## Pages
+
+- [Home](https://jjkrull.github.io/): I'm Jonas Krull, a lighting designer, production manager and network engineer in Frankfurt am Main. I plan, build and run the technical side of trade fair stands, shows and events.
+- [About](https://jjkrull.github.io/about/): About Jonas Krull, lighting designer and technical production manager in Frankfurt am Main.
+- [Projects](https://jjkrull.github.io/projects/): Projects by Jonas Krull, lighting designer in Frankfurt am Main.
+- [Blog](https://jjkrull.github.io/blog/): 
+- [Contact](https://jjkrull.github.io/contact/): Get in touch with Jonas Krull, lighting designer in Frankfurt am Main.
+
+## Projects
+
+- [Milan Design Week](https://jjkrull.github.io/projects/milano-design-week/): At Milan Design Week, I created the lighting design for a Duravit evening event together with avenion and ran the show live as the light operator. The concept turned the historic venue into …
+- [light+building 2026](https://jjkrull.github.io/projects/light-building-2026/): At Light + Building 2026 in Frankfurt, I was responsible for the network infrastructure of Signify's main booth, where I designed and operated a UniFi Wi-Fi network for more than 85 …
+- [prolight+sound 2025](https://jjkrull.github.io/projects/prolight-sound-2025/): At Prolight + Sound 2025 in Frankfurt, I was responsible for the lighting design for avenion’s booth, where I developed an engaging and technically sophisticated light show. The centerpiece …
+- [Duravit AG - ISH 2025](https://jjkrull.github.io/projects/duravit-2025/): For the Internationale Sanitär- und Heizungsmesse (ISH) in Frankfurt, I once again had the opportunity to support Duravit. For the event, I managed a dynamic lighting concept featuring …
+- [Duravit AG - ISH 2023](https://jjkrull.github.io/projects/duravit/): For the Internationale Sanitär- und Heizungsmesse (ISH) Frankfurt, I contributed my expertise in various technical capacities. As a Lighting Designer, I crafted captivating and functional …
+- [Wolf GmbH - ISH](https://jjkrull.github.io/projects/wolf/): As Production Manager for Wolf GmbH's exhibit at ISH Frankfurt 2023, I was responsible for overseeing the entire production process including rigging, lighting, audio, and visuals. My …
+- [Spain - Frankfurt Book Fair](https://jjkrull.github.io/projects/spain-guest-of-honour/): As the technical Production Manager for the prestigious Guest of Honour Pavilion Spain at the Frankfurt Book Fair 2022, I expertly managed and coordinated all technical aspects of the …
+- [ZDF - Frankfurt Book Fair](https://jjkrull.github.io/projects/zdf-frankfurt-book-fair/): In my role as a technical crew member for Das Blaue Sofa, a collaborative event by ZDF, 3sat, and zdf.kultur at the Frankfurt Book Fair 2019, I was responsible for production management …
+- [Sherlock](https://jjkrull.github.io/projects/sherlock/): As the volunteering Project Manager and Technical Director for the Main Taunus Schule Musical Production of Sherlock, I adeptly managed and coordinated all aspects of the project, ensuring …
+- [Singing Sisters](https://jjkrull.github.io/projects/singing-sisters/): As the volunteer project manager and technical director for the Main-Taunus School's musical production of "Singing Sisters," I effectively oversaw and coordinated all aspects of the …
+
+## Blog
+
+- [The Components in Astro Orbit](https://jjkrull.github.io/blog/the-components/): Astro Orbit comes with the 46 design-system components of Velocity 2. One page shows each of them, live and with its code.
+- [Your Site in Your Language](https://jjkrull.github.io/blog/your-language/): Astro Orbit comes in English, Spanish, French and Dutch. One setting picks the language, and another language takes one file to translate.
+- [Getting Started with Astro Orbit](https://jjkrull.github.io/blog/getting-started/): Install Astro Orbit, run it on your computer and put it online on Vercel.
+- [Use Your Own Brand Colour](https://jjkrull.github.io/blog/your-own-brand-colour/): One setting changes the colour of the whole theme, and the theme keeps every shade readable in dark and light mode.
+- [Writing Posts and Adding Projects](https://jjkrull.github.io/blog/posts-and-projects/): Where posts and projects live in Astro Orbit, and the fields that control their pages, cards and pictures.
+- [How the 3D Droplet in the Hero Works](https://jjkrull.github.io/blog/the-droplet/): What the 3D scene in Astro Orbit's hero does, and how it stays fast on phones, on devices without a graphics chip and in Lighthouse.
+- [Make Astro Orbit Yours](https://jjkrull.github.io/blog/make-it-yours/): Your name, your links, your colour and every line of text on the site: what's in theme.config.ts.
+- [Use Dark Mode Only](https://jjkrull.github.io/blog/dark-mode-only/): Astro Orbit opens in dark mode, with a switch to light. One setting makes the site dark only and removes the switch.
+
+## Contact
+
+- Email: info@jonaskrull.co
+- Based in: Frankfurt am Main, Germany
+- https://www.linkedin.com/

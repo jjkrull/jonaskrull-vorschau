@@ -1,0 +1,16 @@
+{
+  "name": "Jonas Krull",
+  "short_name": "Jonas Krull",
+  "description": "Jonas Krull: lighting designer, technical production manager and network engineer for trade fairs, events and shows. Based in Frankfurt am Main.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef2f4",
+  "theme_color": "#eef2f4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

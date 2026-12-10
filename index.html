@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jonaskrull.co – Template-Vorschau</title>
+<style>
+  :root { --bg:#f6f5f2; --fg:#151515; --muted:#666; --card:#fff; --line:#e3e1dc; --accent:#b8770e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111; --fg:#eee; --muted:#9a9a9a; --card:#1b1b1b; --line:#2b2b2b; --accent:#f0a830; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:1180px; margin:0 auto; padding:48px 16px 64px; }
+  h1 { font-size:clamp(28px,4vw,40px); margin:0 0 8px; letter-spacing:-.02em; }
+  .lead { color:var(--muted); margin:0 0 32px; max-width:60ch; }
+  .grid { display:grid; gap:20px; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); }
+  a.card { display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; color:inherit; text-decoration:none; transition:transform .15s, border-color .15s; }
+  a.card:hover { transform:translateY(-2px); border-color:var(--accent); }
+  a.card img { width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; display:block; border-bottom:1px solid var(--line); }
+  .body { padding:16px 18px 20px; }
+  .body h2 { margin:0 0 4px; font-size:20px; }
+  .body p { margin:0; color:var(--muted); font-size:14px; }
+  .tag { display:inline-block; margin-top:12px; font-size:12px; color:var(--accent); font-weight:600; }
+  footer { margin-top:40px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>jonaskrull.co · Template-Vorschau</h1>
+  <p class="lead">Drei Astro-Templates mit dem echten Inhalt der alten Seite (10 Projekte, 5 Leistungen, Stand der Sicherung vom 13.11.2026). Texte auf Start- und About-Seiten sind Platzhalter. Nicht für Suchmaschinen freigegeben.</p>
+  <div class="grid">
+    <a class="card" href="orbit/">
+      <img src="shots/orbit.jpg" alt="Startseite Orbit: dunkel, große Überschrift, Bernstein-Akzent">
+      <div class="body"><h2>Orbit</h2><p>Dunkel und großformatig, Projektseiten mit Hero, Video und Galerie. Hell-/Dunkel-Umschalter.</p><span class="tag">Favorit</span></div>
+    </a>
+    <a class="card" href="polaris/">
+      <img src="shots/polaris.jpg" alt="Startseite Polaris: hell, links Name und Leistungen, rechts große Projektbilder">
+      <div class="body"><h2>Polaris</h2><p>Hell und ruhig. Links Name und Leistungen, rechts die Projekte als große Bilder.</p></div>
+    </a>
+    <a class="card" href="starter/">
+      <img src="shots/starter.jpg" alt="Startseite Astro-Starter: Lila-Verlauf, Kachelraster">
+      <div class="body"><h2>Astro-Starter</h2><p>Offizielles Astro-Beispiel, schlank. Basis für ein eigenes Design.</p></div>
+    </a>
+  </div>
+  <footer>Vorschau vom 10.12.2026 · Templates: hansmartensdev/Astro-Orbit, educlopez/Polaris, withastro/astro examples/portfolio (alle MIT)</footer>
+</main>
+</body>
+</html>
